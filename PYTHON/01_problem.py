@@ -1,0 +1,5 @@
+# WRITE A PYTHOON PRORAM TO DISPLAY USERS ENTERS NAME FOLLOWED BY GOOD AFTER NOON USING INPUT FUNCTION
+
+name = input("Enter your name:")
+
+print( f"Godd After Noon {name} ") 
